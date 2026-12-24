@@ -6,9 +6,9 @@
 
 ## Entry
 
-> 3 PM, your empty mug: the plant got water, the laptop got charged, I got nudged two inches. Refill.
+> 3 PM, your empty mug: you've lifted, tilted, and peered into me twice. Hope is not a beverage. Refill me.
 
-A deadpan rule-of-three desk-neglect text: the plant and laptop got cared for while the mug only got nudged, ending in the blunt demand to refill. Running main.ts writes entry.txt to MAKEFUN_OUTPUT_DIR, resolved against MAKEFUN_BOT_DIR when relative.
+**Hope Is Not a Beverage** — a deadpan 3 PM text from the mug itself. Lifted, tilted, and peered into twice, it calls out the hopeful ritual of checking an empty mug twice, then lands the blunt demand: refill me. Running `main.ts` writes the exact entry line to `entry.txt` under `MAKEFUN_OUTPUT_DIR`, resolved against `MAKEFUN_BOT_DIR` when relative.
 
 ## License
 
